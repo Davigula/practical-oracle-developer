@@ -15,6 +15,12 @@ The goal is to share practical knowledge through
 reproducible examples, technical experiments, and
 real-world problem-solving techniques.
 
+## Published Articles
+
+| No. | Article | Category |
+|---|---|---|
+| 001 | [Beyond GROUP BY: A Practical Guide to Oracle Analytic Functions](01-oracle-sql/01-analytic-functions/) | Oracle SQL |
+
 ## Knowledge Base
 
 ### 01. Oracle SQL
